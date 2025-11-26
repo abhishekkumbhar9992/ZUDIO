@@ -1,0 +1,164 @@
+
+.banner-container {
+  width: 100%;
+  overflow: hidden;
+  position: static;
+}
+
+.banner {
+  display: flex;
+  animation: scroll 40s linear infinite;
+}
+
+.banner-item {
+  flex: none;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+}
+
+.banner-item img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  text-align: center;
+}
+
+@keyframes scroll {
+  0% {
+      transform: translateX(0%);
+  }
+  100% {
+      transform: translateX(-200%);
+  }
+}
+
+/* Card CSS */
+.Product-container {
+  width: 100%;
+  margin-top: 3rem;
+  position: static;
+}
+
+.Product-container h1 {
+  text-align: center;
+  margin-top: 5rem;
+}
+
+.Product-container h1 span {
+  color: red;
+}
+
+.Product {
+  width: 100%;
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.Product-item {
+  padding: 1rem;
+  width: calc(25% - 4rem);
+  max-width: 18rem;
+  border: solid 2px #bbbbbb;
+  border-radius: 5px;
+  transition: box-shadow 0.2s ease;
+}
+
+.Product-item:hover {
+  box-shadow: 5px 5px 5px 0px #bbbbbb;
+}
+
+.Product-item img {
+  width: 100%;
+  height: auto;
+  background: linear-gradient(to top, rgba(124, 27, 27, 0.589), gray, white);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.Product-item p {
+  font-weight: 500;
+}
+
+.star
+{
+  color: gold;
+}
+
+.Product-item button {
+  width: 100%;
+  font-weight: 900;
+  color: #fff;
+  background-color: rgb(114, 7, 7);
+  border: solid 1px #fff;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  padding: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.5s ease, color 0.5s ease, border 0.5s ease;
+}
+
+.Product-item button:hover {
+  background-color: transparent;
+  color: #000;
+  border: solid 1px #000;
+}
+.AddToCartButton {
+  display: inline-block;
+  width: 100%;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #e74c3c; /* Vivid red background */
+  border: none;
+  text-decoration: none;
+  border-radius: 30px; /* Fully rounded corners */
+  font-size: 1rem;
+  padding: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+}
+
+.AddToCartButton:hover {
+  background-color: #ffffff; /* Invert colors on hover */
+  color: #e74c3c;
+  transform: scale(1.05); /* Slightly enlarge the button */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Enhance shadow on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .Product-item {
+      width: calc(33.33% - 4rem);
+  }
+}
+
+@media (max-width: 768px) {
+  
+  .Product-item {
+      width: calc(50% - 4rem);
+  }
+
+  .Product-container h1 {
+      margin-top: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .Product-item {
+      width: calc(100% - 4rem);
+  }
+
+  .Product-item img {
+      height: auto;
+  }
+
+  .Product-container h1 {
+      margin-top: 2rem;
+      font-size: 1.5rem;
+  }
+}
